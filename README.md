@@ -26,7 +26,7 @@ An earlier run of the compact edition (`grh-compact/`) used the Mathlib cache. T
 | Mathlib revision | [`56a005855ea17e0b0958f73ec801ae140b0a1679`](https://github.com/leanprover-community/mathlib4/tree/56a005855ea17e0b0958f73ec801ae140b0a1679) |
 | Project | `grh/` (readable edition) |
 
-The upstream commit is recorded in the ZIP archive metadata. The Mathlib revision is confirmed by both the project configuration and the build log. CPU and memory figures describe the resources reported by the server before building, not necessarily resources dedicated to the run. The build log does not independently record the thread setting or total wall-clock time.
+The upstream commit is stored in the ZIP archive metadata. The Mathlib revision is confirmed by both the project configuration and the build log. 
 
 ## 3. Build results
 
@@ -43,7 +43,7 @@ The upstream commit is recorded in the ZIP archive metadata. The Mathlib revisio
 | Warning messages | 10 |
 | Final theorem axiom checks | 5 / 5 |
 
-The 803 project modules were checked by matching the `.lean` files under `grh/src/` in the source archive against the module names in the build log. The 9,852 jobs include dependencies and auxiliary build tasks; they are not a count of mathematical proof steps.
+The 803 project modules were checked by matching the `.lean` files under `grh/src/` in the source archive against the module names in the build log. The 9,852 jobs include dependencies and auxiliary build tasks.
 
 The last part of the build log reads:
 
@@ -127,14 +127,6 @@ For a source build, do not run `lake exe cache get` or copy an existing `.lake` 
 
 The logs can be viewed on GitHub or downloaded via the file's **Raw** / **Download raw file** option. To download both together, use **Code → Download ZIP** on the repository page.
 
-### SHA-256 checksums
-
-The following hashes identify the exact source archive used for the module comparison and the two published log files (before any line-ending conversion):
-
-```text
-e6743c8068c1bfaf426f459a5b1e5468e09f23da82c5792421b014b1f0513ea3  grh-lean-main.zip
-71343f3b03f32d36ce78d3141dc32f6531f6c01f22ade94e0217a74e34e557d3  build-from-source.log
-2c7b168860c39a4b4afd417a327bbbd8a2a0615372655c5d4bd329fb06e7f3d5  axioms.log
 ```
 
 ## 7. Interpretation and limitations
