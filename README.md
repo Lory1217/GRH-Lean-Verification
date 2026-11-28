@@ -18,8 +18,8 @@ An earlier run of the compact edition (`grh-compact/`) used the Mathlib cache. T
 | Item | Configuration |
 | --- | --- |
 | Operating environment | Linux server |
-| Available logical CPUs (reported) | 112 |
-| Total memory (reported) | 251 GiB |
+| Available logical CPUs | 112 |
+| Total memory | 251 GiB |
 | Lean version | `v4.35.0` |
 | Lean thread setting in the reproduction procedure | `LEAN_NUM_THREADS=16` |
 | Upstream source snapshot | [`72fead102f663d5c7a407964a13dc0cf9d977207`](https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207) |
